@@ -1,0 +1,138 @@
+\begin{thebibliography}{18}
+\providecommand{\natexlab}[1]{#1}
+\providecommand{\url}[1]{\texttt{#1}}
+\expandafter\ifx\csname urlstyle\endcsname\relax
+  \providecommand{\doi}[1]{doi: #1}\else
+  \providecommand{\doi}{doi: \begingroup \urlstyle{rm}\Url}\fi
+
+\bibitem[Ben-Sasson et~al.(2014)Ben-Sasson, Chiesa, Garman, Green, Miers,
+  Tromer, and Virza]{zerocash}
+Eli Ben-Sasson, Alessandro Chiesa, Christina Garman, Matthew Green, Ian Miers,
+  Eran Tromer, and Madars Virza.
+\newblock Zerocash: Decentralized anonymous payments from bitcoin.
+\newblock In \emph{IEEE Symposium on Security and Privacy}, 2014.
+\newblock \url{https://eprint.iacr.org/2014/349}.
+
+\bibitem[Engelmann et~al.(2021)Engelmann, M{\"u}ller, Peter, Kargl, and
+  B{\"o}sch]{swapct}
+Felix Engelmann, Lukas M{\"u}ller, Andreas Peter, Frank Kargl, and Christoph
+  B{\"o}sch.
+\newblock {SwapCT}: Swap confidential transactions for privacy-preserving
+  multi-token exchanges.
+\newblock \emph{Proceedings on Privacy Enhancing Technologies}, 2021\penalty0
+  (4):\penalty0 270--290, 2021.
+\newblock \url{https://doi.org/10.2478/popets-2021-0070}.
+
+\bibitem[Baum et~al.(2021)Baum, David, and Frederiksen]{p2dex}
+Carsten Baum, Bernardo David, and Tore~Kasper Frederiksen.
+\newblock {P2DEX}: Privacy-preserving decentralized cryptocurrency exchange.
+\newblock In \emph{Applied Cryptography and Network Security}, pages 163--194,
+  2021.
+\newblock \url{https://doi.org/10.1007/978-3-030-78372-3_7}.
+
+\bibitem[Bender and Kraut(n.d.)]{renegade}
+Christopher Bender and Joseph Kraut.
+\newblock Renegade whitepaper: Protocol specification, v0.6, n.d.
+\newblock Project white paper. \url{https://whitepaper.renegade.fi/}.
+
+\bibitem[Garreta et~al.(2023)Garreta, G{\k{a}}gol, Stouka, Straszak, and
+  Zajac]{common}
+Albert Garreta, Adam G{\k{a}}gol, Aikaterini-Panagiota Stouka, Damian Straszak,
+  and Michal Zajac.
+\newblock {COMMON}: Order book with privacy, 2023.
+\newblock Cryptology ePrint Archive, Report 2023/1868.
+  \url{https://eprint.iacr.org/2023/1868}.
+
+\bibitem[Arote et~al.(2026)Arote, Saiz, Saguillo, and Kiffer]{renegade-study}
+Prerna Arote, Adrian Saiz, Oriol Saguillo, and Lucianna Kiffer.
+\newblock Cryptographic security is not enough: Privacy gaps in the renegade
+  decentralized dark pool, 2026.
+\newblock arXiv preprint 2609.27100. \url{https://arxiv.org/abs/2609.27100}.
+
+\bibitem[Kosba et~al.(2016)Kosba, Miller, Shi, Wen, and Papamanthou]{hawk}
+Ahmed Kosba, Andrew Miller, Elaine Shi, Zikai Wen, and Charalampos Papamanthou.
+\newblock Hawk: The blockchain model of cryptography and privacy-preserving
+  smart contracts.
+\newblock In \emph{IEEE Symposium on Security and Privacy}, 2016.
+\newblock \url{https://doi.org/10.1109/SP.2016.55}.
+
+\bibitem[Cheng et~al.(2019)Cheng, Zhang, Kos, He, Hynes, Johnson, Juels,
+  Miller, and Song]{ekiden}
+Raymond Cheng, Fan Zhang, Jernej Kos, Warren He, Nicholas Hynes, Noah Johnson,
+  Ari Juels, Andrew Miller, and Dawn Song.
+\newblock Ekiden: A platform for confidentiality-preserving, trustworthy, and
+  performant smart contract execution.
+\newblock In \emph{IEEE European Symposium on Security and Privacy}, 2019.
+\newblock \url{https://doi.org/10.1109/EuroSP.2019.00023}.
+
+\bibitem[Bentov et~al.(2019)Bentov, Ji, Zhang, Breidenbach, Daian, and
+  Juels]{tesseract}
+Iddo Bentov, Yan Ji, Fan Zhang, Lorenz Breidenbach, Philip Daian, and Ari
+  Juels.
+\newblock Tesseract: Real-time cryptocurrency exchange using trusted hardware.
+\newblock In \emph{ACM SIGSAC Conference on Computer and Communications
+  Security}, pages 1521--1538, 2019.
+\newblock \url{https://doi.org/10.1145/3319535.3363221}.
+
+\bibitem[Knauth et~al.(2018)Knauth, Steiner, Chakrabarti, Lei, Xing, and
+  Vij]{ratls}
+Thomas Knauth, Michael Steiner, Somnath Chakrabarti, Li~Lei, Cedric Xing, and
+  Mona Vij.
+\newblock Integrating remote attestation with transport layer security, 2018.
+\newblock arXiv:1801.05863. \url{https://arxiv.org/abs/1801.05863}.
+
+\bibitem[Cartlidge et~al.(2021)Cartlidge, Smart, and Alaoui]{mpc-darkpool}
+John Cartlidge, Nigel~P. Smart, and Younes~Talibi Alaoui.
+\newblock Multi-party computation mechanism for anonymous equity block trading:
+  A secure implementation of turquoise plato uncross.
+\newblock \emph{Intelligent Systems in Accounting, Finance and Management},
+  28\penalty0 (4):\penalty0 239--267, 2021.
+\newblock \url{https://doi.org/10.1002/isaf.1502}.
+
+\bibitem[Grassi et~al.(2021)Grassi, Khovratovich, Rechberger, Roy, and
+  Schofnegger]{poseidon}
+Lorenzo Grassi, Dmitry Khovratovich, Christian Rechberger, Arnab Roy, and
+  Markus Schofnegger.
+\newblock Poseidon: A new hash function for zero-knowledge proof systems.
+\newblock In \emph{USENIX Security Symposium}, 2021.
+\newblock \url{https://eprint.iacr.org/2019/458}.
+
+\bibitem[Krawczyk and Eronen(2010)]{hkdf}
+Hugo Krawczyk and Pasi Eronen.
+\newblock {HMAC}-based extract-and-expand key derivation function ({HKDF}).
+\newblock Technical Report 5869, RFC Editor, 2010.
+\newblock \url{https://www.rfc-editor.org/rfc/rfc5869}.
+
+\bibitem[Langley et~al.(2016)Langley, Hamburg, and Turner]{x25519}
+Adam Langley, Mike Hamburg, and Sean Turner.
+\newblock Elliptic curves for security.
+\newblock Technical Report 7748, RFC Editor, 2016.
+\newblock \url{https://www.rfc-editor.org/rfc/rfc7748}.
+
+\bibitem[Nir and Langley(2018)]{chacha}
+Yoav Nir and Adam Langley.
+\newblock Chacha20 and poly1305 for {IETF} protocols.
+\newblock Technical Report 8439, RFC Editor, 2018.
+\newblock \url{https://www.rfc-editor.org/rfc/rfc8439}.
+
+\bibitem[{Darknyx project}(2026{\natexlab{a}})]{darknyx-offline}
+{Darknyx project}.
+\newblock Serial relocking comparison and local artifact measurements, December
+  2026{\natexlab{a}}.
+\newblock December 11 benchmark archive. Includes ledger checks and
+  reproduction instructions.
+
+\bibitem[{Solana Improvement Documents}(n.d.)]{txv1}
+{Solana Improvement Documents}.
+\newblock {SIMD}-0385: Transaction v1, n.d.
+\newblock
+  \url{https://github.com/solana-foundation/solana-improvement-documents/blob/main/proposals/0385-transaction-v1.md}.
+
+\bibitem[{Darknyx project}(2026{\natexlab{b}})]{darknyx-run}
+{Darknyx project}.
+\newblock Post-v1 {CVM} batch traces and generated reports, September
+  2026{\natexlab{b}}.
+\newblock September 4--5 benchmark archive. Source location in the artifact
+  appendix.
+
+\end{thebibliography}

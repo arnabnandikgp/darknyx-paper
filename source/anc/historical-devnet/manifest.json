@@ -1,0 +1,95 @@
+{
+  "sourceCommit": "3bb052c28aeb7877f6c622f76058f60976b526bc",
+  "imageTag": "tee-v3-hardening-92",
+  "imageDigest": "sha256:dd31985fee01d921ed4c8e0ea49e479b25a69583831d95d2e60d8bc8d1a2c0f0",
+  "identitySource": "September 5 run investigation and local git tag",
+  "composeHash": "abdc838c3c51a96d9e1f1da44f23e634e9c756658a2bf6135dcd6c0a92f9e726",
+  "platform": {
+    "description": "prod9 tdx.xlarge",
+    "vcpus": 8,
+    "memoryGb": 16,
+    "shards": 4
+  },
+  "rawJsonRedactions": [
+    "endpoint",
+    "batches[].match_ids"
+  ],
+  "runs": [
+    {
+      "strategy": "Bids first, 15 orders/s",
+      "submittedAtUtc": "2026-09-04T12:37:50.184000+00:00",
+      "rawJson": "tx-v1-prod9-rapidsnark-c1-2026-09-04.json",
+      "sourceJsonSha256": "15b25fe73792cf23cfdaff0b2e7f8435f73fbad682802bdeeaab5a3ec405470a",
+      "archivedJsonSha256": "849e370c5daedc794ccebe76a9a23557b4eecc4c11176d957ea9c3509437d15d",
+      "allBatches": 18,
+      "measuredBatches": 17,
+      "confirmedMatches": 144,
+      "measuredConfirmedMatches": 134,
+      "measurementWindowMs": 100003,
+      "matchesPerSecond": 1.34,
+      "occupancyPct": 49.26,
+      "batchTotalP50Ms": 5726,
+      "batchTotalP95Ms": 6579,
+      "measuredRebroadcasts": 0,
+      "companionJsonSha256": "184ad46d529ab584a15e9407d0998ba461fa271220e461b3ad7b04c6c45d046e"
+    },
+    {
+      "strategy": "Burst diagnostic",
+      "submittedAtUtc": "2026-09-04T18:07:28.466000+00:00",
+      "rawJson": "tx-v1-prod9-rapidsnark-c1-full-pack-2026-09-04.json",
+      "sourceJsonSha256": "943a26946979fd0b244c980a4ddac04fedbdcf95a1d7e40c54ebf7e2b2fb0d02",
+      "archivedJsonSha256": "2a49712e8abe6bfbe35e8a743b9c408a3f9e63bd2ee576fb4b05388ab1d4b7b9",
+      "allBatches": 18,
+      "measuredBatches": 17,
+      "confirmedMatches": 144,
+      "measuredConfirmedMatches": 142,
+      "measurementWindowMs": 95381,
+      "matchesPerSecond": 1.489,
+      "occupancyPct": 52.21,
+      "batchTotalP50Ms": 5559,
+      "batchTotalP95Ms": 6138,
+      "measuredRebroadcasts": 0,
+      "companionJsonSha256": "8c4514d4cb6ebebc310273e669f521542f2eee6c8fc13a8c3ec4ec635ed94c5e"
+    },
+    {
+      "strategy": "Eight verified transports, waves",
+      "submittedAtUtc": "2026-09-04T18:32:39.744000+00:00",
+      "rawJson": "tx-v1-prod9-rapidsnark-c1-packing-ceiling-2026-09-04.json",
+      "sourceJsonSha256": "bcfd3314fe6fb9b5dd092a83db0c5f6c33260f200a0ea430a1fa5bacd3ccb94d",
+      "archivedJsonSha256": "c0d98738b51f9399ab391b59191ac3173c916ce318b7a2f130b775ba8d0e2fc1",
+      "allBatches": 20,
+      "measuredBatches": 19,
+      "confirmedMatches": 144,
+      "measuredConfirmedMatches": 128,
+      "measurementWindowMs": 138720,
+      "matchesPerSecond": 0.923,
+      "occupancyPct": 42.11,
+      "batchTotalP50Ms": 5539,
+      "batchTotalP95Ms": 6356,
+      "measuredRebroadcasts": 0,
+      "companionJsonSha256": "6c02e22f19cc57e4317e95db4ff66c0db558d5a85ed547ade6a74b4a14982a79"
+    },
+    {
+      "strategy": "Twenty verified transports, waves",
+      "submittedAtUtc": "2026-09-04T21:57:03.161000+00:00",
+      "rawJson": "tx-v1-prod9-rapidsnark-c1-packing-ceiling-final-2026-09-05.json",
+      "sourceJsonSha256": "1d94a3287f6cb02cc42a99cf20e9ba77ae210c20ab4131db0219cae2bdf3cb0e",
+      "archivedJsonSha256": "f8d5385d631094b6a0e0ec88d1e53956f981bc14d92eaeceae0c13e842b69f28",
+      "allBatches": 21,
+      "measuredBatches": 20,
+      "confirmedMatches": 144,
+      "measuredConfirmedMatches": 128,
+      "measurementWindowMs": 147810,
+      "matchesPerSecond": 0.866,
+      "occupancyPct": 40.0,
+      "batchTotalP50Ms": 5796,
+      "batchTotalP95Ms": 8312,
+      "measuredRebroadcasts": 2,
+      "companionJsonSha256": "895891e0a1bfab8203c44c20f1928cf7ef95ad6b258a4679000886616386b5b7"
+    }
+  ],
+  "companionRedactions": [
+    "app_id",
+    "boot_session_id (replaced by SHA-256)"
+  ]
+}

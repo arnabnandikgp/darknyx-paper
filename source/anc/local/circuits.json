@@ -1,0 +1,252 @@
+{
+  "valid_deposit": {
+    "constraints": 2413,
+    "public_inputs": 5,
+    "outputs": 0,
+    "public_signals": 5,
+    "files": {
+      "source": {
+        "path": "circuits/valid_deposit/circuit.circom",
+        "bytes": 3220,
+        "sha256": "2720aeb65e34622f63b76abe4f40a67ac331696f9e0826c87d703e7e3252a0ee"
+      },
+      "r1cs": {
+        "path": "circuits/build/valid_deposit/circuit.r1cs",
+        "bytes": 349400,
+        "sha256": "2ca56641fb7f922f76d13b31de197e50a48517659d615b8f8b6ad94a6cd6742d"
+      },
+      "zkey": {
+        "path": "circuits/build/valid_deposit/circuit_final.zkey",
+        "bytes": 1155531,
+        "sha256": "3b0f1291191bba97ba66e88bd3da80eb487935662be8c5ca2e61e395ccfa9b9f"
+      },
+      "wasm": {
+        "path": "circuits/build/valid_deposit/circuit_js/circuit.wasm",
+        "bytes": 3052588,
+        "sha256": "1bd77b4cc5ddafa1fcbd60ffa6623ee15c089746b4a162dcff8b74b1b4062156"
+      },
+      "verifier_key": {
+        "path": "circuits/build/valid_deposit/verification_key.json",
+        "bytes": 3654,
+        "sha256": "c8e7e6e2aa37872c4fef349d0b3c2d08ee8ae3417e0110d8d5714f3aa393fd49"
+      },
+      "native_generator": {
+        "path": "circuits/build/valid_deposit/circuit_cpp/circuit",
+        "bytes": 4913416,
+        "sha256": "7d2ad08e22bca837010bddd5eb82e79ec20c13d804386fddc9d8ac21ac5a1de6"
+      },
+      "native_generator_data": {
+        "path": "circuits/build/valid_deposit/circuit_cpp/circuit.dat",
+        "bytes": 1034680,
+        "sha256": "0241aedf03f5ce8da38d376dadf7f5e7fb045c20e488aa4e093224858aaa0b91"
+      }
+    }
+  },
+  "valid_input": {
+    "constraints": 12575,
+    "public_inputs": 4,
+    "outputs": 0,
+    "public_signals": 4,
+    "files": {
+      "source": {
+        "path": "circuits/valid_input/circuit.circom",
+        "bytes": 6069,
+        "sha256": "5a57270cf7bdf50844998ab21485ec8f242875d2047c5c462436df03c15b3acb"
+      },
+      "r1cs": {
+        "path": "circuits/build/valid_input/circuit.r1cs",
+        "bytes": 1698112,
+        "sha256": "d921c5363d05e7b5bac2dec2f9d7c6b3e4badf295fedcb372b61eed246a58943"
+      },
+      "zkey": {
+        "path": "circuits/build/valid_input/circuit_final.zkey",
+        "bytes": 5599645,
+        "sha256": "731be5a766036c4f9bfcfa3e50bc1318cf73263231adab9145ce62b00bfc57bf"
+      },
+      "wasm": {
+        "path": "circuits/build/valid_input/circuit_js/circuit.wasm",
+        "bytes": 3112246,
+        "sha256": "e9fed1df936dbe12a9d82c9bd9f426e9074a2a517e0f2fb7947af205734fa58f"
+      },
+      "verifier_key": {
+        "path": "circuits/build/valid_input/verification_key.json",
+        "bytes": 3477,
+        "sha256": "01909a14231a53fad8fbad3b98ea66f5762d45996aaceda6ae1e24582f214406"
+      },
+      "native_generator": {
+        "path": "circuits/build/valid_input/circuit_cpp/circuit",
+        "bytes": 4913896,
+        "sha256": "e6326d521720d768690b2a2d872eaa834af80ccc0421c4b2ecfe75b1ee08688d"
+      },
+      "native_generator_data": {
+        "path": "circuits/build/valid_input/circuit_cpp/circuit.dat",
+        "bytes": 1116144,
+        "sha256": "c28160e4e1b76d9aad485c8c0a0ce4013a3dff244ea67e46ee0347c296a24089"
+      }
+    }
+  },
+  "valid_spend": {
+    "constraints": 12576,
+    "public_inputs": 6,
+    "outputs": 1,
+    "public_signals": 7,
+    "files": {
+      "source": {
+        "path": "circuits/valid_spend/circuit.circom",
+        "bytes": 7452,
+        "sha256": "8b870f2d34ad9cddeb8c1051e7a3c03bdda1cc21d002e33595b52cfe987f13c1"
+      },
+      "r1cs": {
+        "path": "circuits/build/valid_spend/circuit.r1cs",
+        "bytes": 1698256,
+        "sha256": "c272d590fd15c14e01df41cf77baefa2ec6e76b7b0e5c353b8e1bf7b465cce28"
+      },
+      "zkey": {
+        "path": "circuits/build/valid_spend/circuit_final.zkey",
+        "bytes": 5600825,
+        "sha256": "79a21aa30fbb7968ba25720c977b1c550cd5cb0a21b66ec454d004fc76e435c1"
+      },
+      "wasm": {
+        "path": "circuits/build/valid_spend/circuit_js/circuit.wasm",
+        "bytes": 3111490,
+        "sha256": "d181003ce3c2ecf7095e51d1fddcd19d685f85fcec3647ab5c399b9bc3670787"
+      },
+      "verifier_key": {
+        "path": "circuits/build/valid_spend/verification_key.json",
+        "bytes": 4026,
+        "sha256": "fce36810c6e725dd161f802623e831471504e2843438c3ad2d796353b1c932a7"
+      },
+      "native_generator": {
+        "path": "circuits/build/valid_spend/circuit_cpp/circuit",
+        "bytes": 4913544,
+        "sha256": "43a5f9fac39224ee4cbfdf953ea7b63cc985c146c9c18819028620f2623b7d1e"
+      },
+      "native_generator_data": {
+        "path": "circuits/build/valid_spend/circuit_cpp/circuit.dat",
+        "bytes": 1116168,
+        "sha256": "9dc7be9ea570c99b294cdcebb457074bd5f5f86b74f29e5336ead94710eb2f4a"
+      }
+    }
+  },
+  "valid_merge_k2": {
+    "constraints": 26656,
+    "public_inputs": 3,
+    "outputs": 3,
+    "public_signals": 6,
+    "files": {
+      "source": {
+        "path": "circuits/valid_merge_k2/circuit.circom",
+        "bytes": 302,
+        "sha256": "cd73c2bb7271b7a9f995b4937829055768ac2c120417991204f0f5061d844df5"
+      },
+      "r1cs": {
+        "path": "circuits/build/valid_merge_k2/circuit.r1cs",
+        "bytes": 3628544,
+        "sha256": "e0088ca37e26545f32abe34f5ae2f89ae9ec0f73fa6e2b073e66d445942f4fbf"
+      },
+      "zkey": {
+        "path": "circuits/build/valid_merge_k2/circuit_final.zkey",
+        "bytes": 11728304,
+        "sha256": "f74a332f3e1e204916942976192958d4f61c30888f143a97227c636fd83000c6"
+      },
+      "wasm": {
+        "path": "circuits/build/valid_merge_k2/circuit_js/circuit.wasm",
+        "bytes": 3271462,
+        "sha256": "5de4f64c5837f50642157b8849838bc24d956217c9716c75a668fe746e65b518"
+      },
+      "verifier_key": {
+        "path": "circuits/build/valid_merge_k2/verification_key.json",
+        "bytes": 3839,
+        "sha256": "850f968f7dfbf246391bd22d61f0ec8a31427f64eeea49cab3bf77b741227ee1"
+      },
+      "native_generator": {
+        "path": "circuits/build/valid_merge_k2/circuit_cpp/circuit",
+        "bytes": 4913928,
+        "sha256": "d20958a735c17d8c3c8daad090e428e5d882d9ea0723959c3b78f1ef4f1073c7"
+      },
+      "native_generator_data": {
+        "path": "circuits/build/valid_merge_k2/circuit_cpp/circuit.dat",
+        "bytes": 1228912,
+        "sha256": "ecf45244d6bcf0444bbc651bbacfe49b3133014ead66e621405cefc6db710be8"
+      }
+    }
+  },
+  "valid_merge_k4": {
+    "constraints": 50794,
+    "public_inputs": 3,
+    "outputs": 5,
+    "public_signals": 8,
+    "files": {
+      "source": {
+        "path": "circuits/valid_merge_k4/circuit.circom",
+        "bytes": 311,
+        "sha256": "4573d030fcba6f9494c6f6b9c9e6070b22b952847ce4249aa167ac2a42c6fb54"
+      },
+      "r1cs": {
+        "path": "circuits/build/valid_merge_k4/circuit.r1cs",
+        "bytes": 6889352,
+        "sha256": "410bf974f578416711f7f077d91244b480f3b8579e62049e02734d087e00381f"
+      },
+      "zkey": {
+        "path": "circuits/build/valid_merge_k4/circuit_final.zkey",
+        "bytes": 22555184,
+        "sha256": "3d930b60d7a98bde0745ba74ad59f6426efea216589732d1e85bb1d9f17d2875"
+      },
+      "wasm": {
+        "path": "circuits/build/valid_merge_k4/circuit_js/circuit.wasm",
+        "bytes": 3368105,
+        "sha256": "bc7667bee4a3500f74afc0c00b030398fb18eccaf86d983770b8a6b01b95a3c4"
+      },
+      "verifier_key": {
+        "path": "circuits/build/valid_merge_k4/verification_key.json",
+        "bytes": 4205,
+        "sha256": "2b66aa9d7f7a94467c3db1f22ec12d4225a2e4518748c804857164bc65bfe064"
+      },
+      "native_generator": {
+        "path": "circuits/build/valid_merge_k4/circuit_cpp/circuit",
+        "bytes": 4913928,
+        "sha256": "1eb7f73cd881b3b50ac89beb04b3da4cd12edff9c3423a307397afb5d0d38651"
+      },
+      "native_generator_data": {
+        "path": "circuits/build/valid_merge_k4/circuit_cpp/circuit.dat",
+        "bytes": 1422304,
+        "sha256": "c75ebd6bba452d584fcf7ce441a81d33ba52be4f23195ae85f18afebb0a0f3f2"
+      }
+    }
+  },
+  "match_batch_n16": {
+    "constraints": 290424,
+    "public_inputs": 2,
+    "outputs": 0,
+    "public_signals": 2,
+    "files": {
+      "source": {
+        "path": "circuits/match_batch_n16/circuit.circom",
+        "bytes": 250,
+        "sha256": "4fc3c95858de9ff8d5d890cb7a8fade560b8ce8f2db7577bf8b7603d0ea3f99e"
+      },
+      "r1cs": {
+        "path": "circuits/build/match_batch_n16/circuit.r1cs",
+        "bytes": 42699004,
+        "sha256": "1f0bfd6d3d82c55c0c3588f8779b1971baba5c671331415ebb01db9196875fa1"
+      },
+      "zkey": {
+        "path": "circuits/build/match_batch_n16/circuit_final.zkey",
+        "bytes": 138085153,
+        "sha256": "ddd2cd209bb36b8bbdb39faec67c7a369007aebabc10edf977c50eeabf9e4261"
+      },
+      "wasm": {
+        "path": "circuits/build/match_batch_n16/circuit_js/circuit.wasm",
+        "bytes": 8372926,
+        "sha256": "30a7da787529ca22192876b5cc4bc01e942734823fc15cc38af0fd1f273bd574"
+      },
+      "verifier_key": {
+        "path": "circuits/build/match_batch_n16/verification_key.json",
+        "bytes": 3108,
+        "sha256": "c56524c16599facccd294d51592d731e03782ebaad4eaaf435869ba2ef8aaa6f"
+      },
+      "native_generator": null,
+      "native_generator_data": null
+    }
+  }
+}
